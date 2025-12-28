@@ -1,0 +1,16 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+/appsettings.Development.json
+# Rider ignored files
+/contentModel.xml
+/projectSettingsUpdater.xml
+/.idea.MoneyTreesApi.iml
+/modules.xml
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# Editor-based HTTP Client requests
+/httpRequests/

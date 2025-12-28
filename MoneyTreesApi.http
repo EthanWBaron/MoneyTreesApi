@@ -1,0 +1,6 @@
+@MoneyTreesApi_HostAddress = http://localhost:5232
+
+GET {{MoneyTreesApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
